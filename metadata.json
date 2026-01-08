@@ -1,0 +1,5 @@
+{
+  "name": "UzbekScript Converter",
+  "description": "A powerful tool to convert Cyrillic Uzbek DOCX documents to Latin Uzbek script while preserving formatting, enhanced with Gemini AI for document summarization.",
+  "requestFramePermissions": []
+}
